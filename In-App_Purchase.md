@@ -23,3 +23,27 @@
   期間を限定した項目を販売できる  
   静的コンテンツに時間 ベースでアクセスできる製品に使用する
 
+# アプリ内課金テストまでの手順
+## iTunes Connect
+* 「Contracts, Tax, and Banking」で、Contact Info、Bank Info、Tax Info を登録する
+
+## iOS Developer Center
+* iOS Provisioning Portal->Provisioning Portalの左メニューからApp IDsを選択->アプリ内課金を行うアプリのIn App Purchasを"Enabled"にする
+* 左メニューのProvisioningで先ほど作成したApp IDでDevelopment Provisioning Profileを作成し、ダウンロードする
+
+## iTunes Connect	
+* 「Manage Your Applications」でアプリを登録する
+
+* 「Manage Your In App Purchases」で、登録したアプリにアプリ内課金をする商品を登録する
+
+* 「Manage Users」でアプリ内課金用のテストアカウントを作成する
+
+## アプリケーションへの実装
+* Xcode メニューのプロジェクト->プロジェクト情報を編集->ビルドタブ->コード署名IDのProvisioning Profileに「iOS Developer Center」でダウンロードした Development Provisioning Profile を設定する
+
+
+# 実機テストでの注意点
+* 「iTunes & App Stores」にサインインしているアカウントがない状態にする
+
+* 「iTunes & App Stores」には、テスト用アカウントでサインインしてはいけない  
+   購入操作時に、iTunesアカウントのユーザーID、パスワードを聞いてきたときに、作成したテスト用アカウントを入力する
