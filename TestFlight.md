@@ -22,7 +22,7 @@
 * TestFlightアプリのインストール
 * テストアプリのインストール
 
-
+参考： http://qiita.com/Raugh/items/9e803fbb03391cf1b388
 
 
 
