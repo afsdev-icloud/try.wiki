@@ -15,4 +15,14 @@
 * 「App Store Review Guidelines」にそっているかどうかAppleの審査が必要
 
 ## 新TestFlightの使用方法
+* テスト用Appの追加
+* テストユーザの追加
+* アプリのアップロード
+* Appのプレリリース
+* TestFlightアプリのインストール
+* テストアプリのインストール
+
+
+
+
 
