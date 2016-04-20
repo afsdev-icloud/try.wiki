@@ -8,7 +8,7 @@
 * Appleのレビュー審査が必要
 
 ## 通常のAd-Hoc配布
-
+![Ad-Hoc](images/AdHoc_normal.png)
 
 ## TestFlightを利用したAd-Hoc配布
 
