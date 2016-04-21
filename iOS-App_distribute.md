@@ -10,7 +10,7 @@
 ## 通常のAd-Hoc配布
 * デバイス１台ずつに作業が必要
 * 同じロケーションでの作業になる
-* テストに使うデバイスのUDIDが設定必要
+* テストに使うデバイスのUDIDが設定に必要
 
 ![Ad-Hoc](https://github.com/afsdev-icloud/try/wiki/images/AdHoc_normal.png)
 
