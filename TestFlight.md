@@ -38,8 +38,12 @@
 ## アプリのアップロード
 * Xcodeでテストするアプリをアーカイブ（Product → Archive）する
 * オーガナイザ（Window → Organizer）を開く
-* Archivesからアップロードするアプリとバージョンを選び、「Upload App Store」ボタンを選択
+* Archivesからアップロードするアプリとバージョンを選び、「Validate」ボタンを選択する
+  成功した後、「Upload App Store」ボタンを選択
 * Development Teamを選択 → Device選択 → アクセス許可 … 完了
+
+注意）
+* アイコンが設定されていないとエラーになり、受け付けられない　（ERROR ITMS-90022）
 
 ### IPAファイルの出力
 * Archivesからアップロードするアプリとバージョンを選び、「Export」ボタンを選択
