@@ -15,11 +15,11 @@
 * 「App Store Review Guidelines」にそっているかどうかAppleの審査が必要
 
 ## 新TestFlightの使用方法
-* 証明書を作成 … 「App Store and Ad Hoc」を指定する
-* App IDを作成
+* 証明書を作成 … Mac「キーチェーンアクセス」，Developer - Certificates Identifiers & Profiles 「Certificates」
+* App IDを作成 … Developer - Certificates Identifiers & Profiles 「Identifiers」
 * テスト用Appの追加　…　iTunesConnect 「マイApp」
 * テストユーザの追加　…　iTunesConnect 「ユーザと役割」
-* Provisioning Profileを作成 … 「Ad Hoc」を指定する
+* Provisioning Profileを作成 … Developer - Certificates Identifiers & Profiles 「Provisioning Profiles」
 * アプリのアップロード　…　Xcode
 * Appのプレリリース　…　iTunesConnectの「マイApp」
 * TestFlightアプリのインストール　…　実機
@@ -27,6 +27,13 @@
 
 参考： http://qiita.com/Raugh/items/9e803fbb03391cf1b388
 
+## 証明書の作成
+* 「App Store and Ad Hoc」を指定する
+
+参考： https://akira-watson.com/iphone/apply-application.html
+
+## Provisioning Profileの作成
+* 「Ad Hoc」を指定する
 
 ## アプリのアップロード
 * Xcodeでテストするアプリをアーカイブ（Product → Archive）する
