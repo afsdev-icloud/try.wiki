@@ -1,7 +1,7 @@
 # TestFlight
 * 同時に10個までのアプリをテストすることが可能
 * iOS8.0以上しか対応していない
-* UDIDなどは必要なく、テスターにApple ID（メールアドレス）を教えてもらうだけでいい
+* UDIDなどは必要なく？、テスターにApple ID（メールアドレス）を教えてもらうだけでいい
 
 ## インターナルテスト
 * 関係者によるテスト
@@ -15,14 +15,14 @@
 * 「App Store Review Guidelines」にそっているかどうかAppleの審査が必要
 
 ## 新TestFlightの使用方法
+* 証明書を作成 … 「App Store and Ad Hoc」を指定する
+* App IDを作成
 * テスト用Appの追加　…　iTunesConnect 「マイApp」
 * テストユーザの追加　…　iTunesConnect 「ユーザと役割」
+* Provisioning Profileを作成 … 「Ad Hoc」を指定する
 * アプリのアップロード　…　Xcode
 * Appのプレリリース　…　iTunesConnectの「マイApp」
 * TestFlightアプリのインストール　…　実機
 * テストアプリのインストール
 
 参考： http://qiita.com/Raugh/items/9e803fbb03391cf1b388
-
-
-
