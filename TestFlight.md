@@ -1,18 +1,18 @@
 # TestFlight
-* 同時に10個までのアプリをテストすることが可能
+* 同時に１０個までのアプリをテストすることが可能
 * iOS8.0以上しか対応していない
 * UDIDの収集をせず、テスターにApple ID（メールアドレス）を教えてもらうだけでいい  
   ※ Provisioning Profileを作成する際に１つは必要
 
 ## Internal Testers
 * 関係者によるテスト
-* iTunes ConnectにAdminかTechnicalメンバーとして登録している人に限られ、25人まで登録できる
-* 一人当たり10台のデバイスまでテストできる
-* アップロードしたアプリの有効期限は30日(期限が切れたら再度アップロードが必要)
+* iTunes ConnectにAdminかTechnicalメンバーとして登録している人に限られ、２５人まで登録できる
+* １人当たり１０台のデバイスまでテストできる
+* アップロードしたアプリの有効期限は６０日(期限が切れたら再度アップロードが必要)
 
 ## External Testers
 * ある程度バグがなくなった状態で行う、ベータテスト
-* 1000人まで登録できる
+* ２０００人まで登録できる
 * 「App Store Review Guidelines」にそっているかどうかAppleの審査が必要
 
 ## 新TestFlightの使用方法
@@ -40,7 +40,7 @@
 * Xcodeでテストするアプリをアーカイブ（Product → Archive）する
 * オーガナイザ（Window → Organizer）を開く
 * Archivesからアップロードするアプリとバージョンを選び、「Validate」ボタンを選択する
-  成功した後、「Upload App Store」ボタンを選択
+  成功した後、「Upload App Store」ボタンを選択する
 * Development Teamを選択 → Device選択 → アクセス許可 … 完了
 
 注意）
@@ -54,3 +54,9 @@
 ### IPAファイルの出力
 * Archivesからアップロードするアプリとバージョンを選び、「Export」ボタンを選択
 * 「Save for Ad Hoc Deployment」 → Development Teamを選択 → Device選択 → アクセス許可 … 完了
+
+## Appのプレリリース
+* iTunes Connect 「マイApp」の[TestFlight]タブの「内部テスト」を選択
+* テストするバージョンを選択する
+* 内部テスターを選択し、[テスト開始]ボタンを選択する  
+  → テスターに案内メールが送られる
