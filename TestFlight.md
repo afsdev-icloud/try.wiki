@@ -44,6 +44,7 @@
 * Development Teamを選択 → Device選択 → アクセス許可 … 完了
 
 注意）
+* Archiveメニューがグレーアウトされている場合は、Product → Destination で[Generic iOS Device]を選択する
 * アイコンが設定されていないとエラーになり、受け付けられない　（ERROR ITMS-90022）
 
 ### IPAファイルの出力
