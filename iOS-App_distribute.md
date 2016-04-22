@@ -15,6 +15,5 @@
 ![Ad-Hoc](https://github.com/afsdev-icloud/try/wiki/images/AdHoc_normal.png)
 
 ## TestFlightを利用したAd-Hoc配布
-
-![Ad-Hoc](https://github.com/afsdev-icloud/try/wiki/images/AdHoc_TestFlight.png)
-
+* Apple純正の場所を使ってプレリリースアプリを配布できる
+* ユーザの環境でのアップデート検証を行うことができる
