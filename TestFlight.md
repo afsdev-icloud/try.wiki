@@ -1,22 +1,22 @@
 # TestFlight
-* 同時に１０個までのアプリをテストすることが可能
+* 同時に10個までのアプリをテストすることが可能
 * iOS8.0以上しか対応していない
 * UDIDの収集をせず、テスターにApple ID（メールアドレス）を教えてもらうだけでいい  
   ※ Provisioning Profileを作成する際に１つは必要
 
 ## Internal Testers
 * 関係者によるテスト
-* iTunes ConnectにAdminかTechnicalメンバーとして登録している人に限られ、２５人まで登録できる
-* １人当たり１０台のデバイスまでテストできる
-* アップロードしたアプリの有効期限は６０日(期限が切れたら再度アップロードが必要)
+* iTunes ConnectにAdminかTechnicalメンバーとして登録している人に限られ、25人まで登録できる
+* １人当たり10台のデバイスまでテストできる
+* アップロードしたアプリの有効期限は60日(期限が切れたら再度アップロードが必要)
 
 ## External Testers
 * ある程度バグがなくなった状態で行う、ベータテスト
-* ２０００人まで登録できる
+* 2000人まで登録できる
 * 「App Store Review Guidelines」にそっているかどうかAppleの審査が必要
 
 ## 新TestFlightの使用方法
-* 証明書を作成 … Mac「キーチェーンアクセス」，Developer - Certificates Identifiers & Profiles 「Certificates」
+* 証明書を作成 … Mac「キーチェーンアクセス」， Developer - Certificates Identifiers & Profiles 「Certificates」
 * App IDを作成 … Developer - Certificates Identifiers & Profiles 「Identifiers」
 * テスト用Appの追加　…　iTunes Connect 「マイApp」
 * テストユーザの追加　…　iTunes Connect 「ユーザと役割」
