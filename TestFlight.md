@@ -26,3 +26,14 @@
 * テストアプリのインストール
 
 参考： http://qiita.com/Raugh/items/9e803fbb03391cf1b388
+
+
+## アプリのアップロード
+* Xcodeでテストするアプリをアーカイブ（Product → Archive）する
+* オーガナイザ（Window → Organizer）を開く
+* Archivesからアップロードするアプリとバージョンを選び、「Upload App Store」ボタンを選択
+* Development Teamを選択 → Device選択 → アクセス許可 … 完了
+
+### IPAファイルの出力
+* Archivesからアップロードするアプリとバージョンを選び、「Export」ボタンを選択
+* 「Save for Ad Hoc Deployment」 → Development Teamを選択 → Device選択 → アクセス許可 … 完了
