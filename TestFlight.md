@@ -18,11 +18,11 @@
 ## 新TestFlightの使用方法
 * 証明書を作成 … Mac「キーチェーンアクセス」，Developer - Certificates Identifiers & Profiles 「Certificates」
 * App IDを作成 … Developer - Certificates Identifiers & Profiles 「Identifiers」
-* テスト用Appの追加　…　iTunesConnect 「マイApp」
-* テストユーザの追加　…　iTunesConnect 「ユーザと役割」
+* テスト用Appの追加　…　iTunes Connect 「マイApp」
+* テストユーザの追加　…　iTunes Connect 「ユーザと役割」
 * Provisioning Profileを作成 … Developer - Certificates Identifiers & Profiles 「Provisioning Profiles」
 * アプリのアップロード　…　Xcode
-* Appのプレリリース　…　iTunesConnectの「マイApp」
+* Appのプレリリース　…　iTunes Connectの「マイApp」
 * TestFlightアプリのインストール　…　実機
 * テストアプリのインストール
 
@@ -46,6 +46,10 @@
 注意）
 * Archiveメニューがグレーアウトされている場合は、Product → Destination で[Generic iOS Device]を選択する
 * アイコンが設定されていないとエラーになり、受け付けられない　（ERROR ITMS-90022）
+
+### ビルドの確認
+* iTunes Connect 「マイApp」の[TestFlight]タブから、iOS ビルドに反映されていることを確認する  
+  → iTunes Storeから完了のメールが届く
 
 ### IPAファイルの出力
 * Archivesからアップロードするアプリとバージョンを選び、「Export」ボタンを選択
