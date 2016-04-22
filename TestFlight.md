@@ -39,7 +39,7 @@
 ## アプリのアップロード
 * Xcodeでテストするアプリをアーカイブ（Product → Archive）する
 * オーガナイザ（Window → Organizer）を開く
-* Archivesからアップロードするアプリとバージョンを選び、「Validate」ボタンを選択する
+* Archivesからアップロードするアプリとバージョンを選び、「Validate」ボタンを選択する  
   成功した後、「Upload App Store」ボタンを選択する
 * Development Teamを選択 → Device選択 → アクセス許可 … 完了
 
