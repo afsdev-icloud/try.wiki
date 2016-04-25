@@ -28,8 +28,8 @@
 * 「契約／税金／口座情報」で、contract Info、Bank Info、Tax Info などを登録する。
 
 ## iOS Developer Center
-* iOS Provisioning Portal → Provisioning Portalの左メニューからApp IDsを選択 → アプリ内課金を行うアプリのIn App Purchasを"Enabled"にする。
-* 左メニューのProvisioningで先ほど作成したApp IDでDevelopment Provisioning Profileを作成し、ダウンロードする。
+* Certificates, Identifiers & Profiles → Identifiers 左メニューからApp IDsを選択 → アプリ内課金を行うアプリのIn-App Purchasを"Enabled"にする。
+* 左メニューのIdentifiersで先ほど作成したApp IDsで Provisioning Profile を作成し、ダウンロードする。
 
 ## iTunes Connect	
 * 「Manage Your Applications」でアプリを登録する。
