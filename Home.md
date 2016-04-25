@@ -1,3 +1,5 @@
 Welcome to the wiki!
 
-[iOS-App distribute](iOS-App_distribute)
+[iOSアプリケーション配布](iOS-App_distribute)
+
+[TestFlightによる評価用配布](TestFlight)
