@@ -1,7 +1,9 @@
 Welcome to the wiki!
 
-[iOSアプリケーション配布](iOS-App_distribute)
+# iOSアプリ開発
 
-[TestFlightによる評価用配布](TestFlight)
+* [iOSアプリケーション配布](iOS-App_distribute)
 
-[In App Purchase （アプリ内課金）](In-App_Purchase)
+* [TestFlightによる評価用配布](TestFlight)
+
+* [In App Purchase （アプリ内課金）](In-App_Purchase)
