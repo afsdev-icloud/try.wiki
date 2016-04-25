@@ -32,11 +32,11 @@
 * 左メニューのIdentifiersで先ほど作成したApp IDsで Provisioning Profile を作成し、ダウンロードする。
 
 ## iTunes Connect	
-* 「Manage Your Applications」でアプリを登録する。
+* 「マイ App」でアプリを登録する。
 
 * 「Manage Your In App Purchases」で、登録したアプリにアプリ内課金をする商品を登録する。
 
-* 「Manage Users」でアプリ内課金用のテストアカウントを作成する。
+* 「ユーザと役割」でアプリ内課金用のテストアカウントを作成する。
 
 ## アプリケーションへの実装
 * Xcode メニューのプロジェクト → プロジェクト情報を編集 → ビルドタブ → コード署名IDのProvisioning Profileに「iOS Developer Center」でダウンロードした Development Provisioning Profile を設定する。
