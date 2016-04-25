@@ -16,6 +16,7 @@
 
 ## TestFlightを利用したAd-Hoc配布
 * Apple純正の場所を使ってプレリリースアプリを配布できる
+* Web経由で複数デバイスに対して一斉にAd-Hoc配布を行うことができる
 * ユーザの環境でのアップデート検証を行うことができる
 
 ![Ad-Hoc](https://github.com/afsdev-icloud/try/wiki/images/AdHoc_TestFlight.png)
