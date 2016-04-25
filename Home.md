@@ -1,3 +1,3 @@
 Welcome to the wiki!
 
-[iOS-App_distribute]
+[iOS-App distribute](iOS-App_distribute.md)
