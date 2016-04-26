@@ -1,6 +1,7 @@
 # テニス対戦表の作成アプリ〔Android版〕
 
-## ![マイテニスパートナー](https://github.com/afsdev-icloud/try/wiki/images/TennisPartner.png) マイテニスパートナー （無料）
+## ![マイテニスパートナー](https://github.com/afsdev-icloud/try/wiki/images/TennisPartner.png) マイテニスパートナー　　
+ 　（無料）　https://play.google.com/store/apps/details?id=MyTennisPartner.kobaryu.local
 
 * コート数、試合形式、参加メンバーを選ぶだけの簡単操作ですぐに対戦の組み合わせが作れる。  
   その他にも、メンバー名の登録機能、現在試合中の組み合わせがひと目で分かる進捗機能、メンバーの入れ替え（途中参加、途中退場など）、対戦表をメールで送付する事が出来る機能などが付いている。
@@ -8,8 +9,9 @@
 * 試合形式　　：シングルス、ダブルス
 * プレイヤー数：4名～16名
 
-## ![テニス組み合わせ計算](https://github.com/afsdev-icloud/try/wiki/images/CalcCombination.png) テニス組み合わせ計算 （無料）  
-  ※現在のところ、ダブルスの組み合わせのみ
+## ![テニス組み合わせ計算](https://github.com/afsdev-icloud/try/wiki/images/CalcCombination.png) テニス組み合わせ計算  
+  ※現在のところ、ダブルスの組み合わせのみ  
+ 　（無料）　https://play.google.com/store/apps/details?id=jp.take130.tennis
 * ユーザ情報（名前、性別）が登録できる。
 * 休憩（一時的に計算対象から外す）が設定できる。
 * ユーザの試合回数を考慮した組み合わせを算出できる。
