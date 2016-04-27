@@ -2,10 +2,10 @@
 
 ## 顔検出
 * 顔検出は以前の Android FaceDetector.Face API を改良したもの。
-* 画像やビデオにおける人間の顔の検出を向上させ、容易に編集できるように設計されている。
+* 画像やビデオにおける人間の顔の検出を向上させ、容易に編集できるように設計されている。　
 * 異なる方向でも顔を検出できるため、対象の頭が横を向いていても検出できる。
 
-* これは顔認識 APIではない。単純に人間の顔の領域を検出するだけの新しいAPIです。
+* これは顔認識 APIではない。単純に人間の顔の領域を検出するだけの新しいAPIです。　
 * 顔が一度視野から外れ再び戻ってきた場合、以前に検出された顔とは認識されない。
 
 ## 顔の検出
@@ -25,8 +25,18 @@ APIで人間の顔を検出した場合、顔オブジェクトが返される�
 ### ライブラリ導入
 * build.gradleに次のコードを追加する  
 ```
-    dependencies {  
-        compile 'com.google.android.gms:play-services-vision:7.8.0'  
+    dependencies {
+        compile 'com.google.android.gms:play-services-vision:7.8.0'
     }
+```
+
+### FaceDetectorクラスの生成
+* 画像から顔を検出するためのオブジェクトを生成する
+```
+　　　　FaceDetector FaceDetector = new FaceDetector.Builder(this)
+                                            .setTrackingEnabled(false) // 顔検出するだけなので無効にしておく
+                                            .setLandmarkType(FaceDetector.ALL_LANDMARKS)
+                                            .setMode(FaceDetector.ACCURATE_MODE)
+                                            .build();
 ```
 
