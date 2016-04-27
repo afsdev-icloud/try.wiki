@@ -39,4 +39,21 @@ APIで人間の顔を検出した場合、顔オブジェクトが返される�
                                             .setMode(FaceDetector.ACCURATE_MODE)
                                             .build();
 ```
+* setLandmarkType(int)  
+  デフォルト：NO_LANDMARKS， ALL_LANDMARKSを設定することで検出精度が向上する
+* setMode(int)  
+  デフォルト：FAST_MODE， ACCURATE_MODEに設定することでより多くの顔を検出できる
+
+### 顔検出の実行
+```
+    Bitmap bitmap = ... // 検出対象の画像を準備
+
+    Frame frame = new Frame.Builder().setBitmap(bitmap).build();
+    SparseArray<Face> faces = detector.detect(frame);
+
+    for (int i = 0, size = face.size(); i < size; i++) {
+        // 検出時の処理
+    }
+```
+
 
