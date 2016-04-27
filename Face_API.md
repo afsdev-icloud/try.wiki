@@ -34,10 +34,10 @@ APIで人間の顔を検出した場合、顔オブジェクトが返される�
 * 画像から顔を検出するためのオブジェクトを生成する
 ```
 　　　　FaceDetector FaceDetector = new FaceDetector.Builder(this)
-                                            .setTrackingEnabled(false) // 顔検出するだけなので無効にしておく
-                                            .setLandmarkType(FaceDetector.ALL_LANDMARKS)
-                                            .setMode(FaceDetector.ACCURATE_MODE)
-                                            .build();
+                                        .setTrackingEnabled(false) // 顔検出するだけなので無効にしておく
+                                        .setLandmarkType(FaceDetector.ALL_LANDMARKS)
+                                        .setMode(FaceDetector.ACCURATE_MODE)
+                                        .build();
 ```
 * setLandmarkType(int)  
   デフォルト：NO_LANDMARKS， ALL_LANDMARKSを設定することで検出精度が向上する
