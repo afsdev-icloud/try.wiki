@@ -6,7 +6,8 @@
 
 ## 一般公開（AppStore）
 * Appleのレビュー審査が必要
-* レビュー審査にかかる日数  http://appreviewtimes.com/
+* レビュー審査にかかる日数 : http://appreviewtimes.com/  
+  　例） レビュー待ちからレビュー中になるまで　⇒　4〜7日
 
 ## 通常のAd-Hoc配布
 * デバイス１台ずつに作業が必要
