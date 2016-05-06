@@ -6,6 +6,7 @@
 
 ## 一般公開（AppStore）
 * Appleのレビュー審査が必要
+* レビュー審査にかかる日数  http://appreviewtimes.com/
 
 ## 通常のAd-Hoc配布
 * デバイス１台ずつに作業が必要
