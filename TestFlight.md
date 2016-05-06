@@ -4,13 +4,13 @@
 * UDIDの収集をせず、テスターにApple ID（メールアドレス）を教えてもらうだけでいい  
   ※ Provisioning Profileを作成する際に１つは必要
 
-## Internal Testers
+## Internal Test
 * 関係者によるテスト
 * iTunes ConnectにAdminかTechnicalメンバーとして登録している人に限られ、25人まで登録できる
 * １人当たり10台のデバイスまでテストできる
 * アップロードしたアプリの有効期限は60日(期限が切れたら再度アップロードが必要)
 
-## External Testers
+## External Test
 * ある程度バグがなくなった状態で行う、ベータテスト
 * 2000人まで登録できる
 * 「App Store Review Guidelines」にそっているかどうかAppleの審査が必要
